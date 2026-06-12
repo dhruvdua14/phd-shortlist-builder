@@ -1,0 +1,1822 @@
+{
+  "student_id": "STU_2026_9941",
+  "generated_at": "2026-06-12T08:54:54.148253",
+  "total_recommendations": 55,
+  "shortlist": [
+    {
+      "rank": 1,
+      "supervisor_id": "https://openalex.org/A_PRO_1001",
+      "name": "Dr. Alex Mitchell 1",
+      "institution": "McGill University",
+      "country": "CA",
+      "contact_email": "contact.mitchell1@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.101",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Your interest in clinical psychology finds a strong match with Dr. [PI's Name]'s work, which focuses on advancing empirical methodologies for PTSD biomarkers. This research offers a powerful avenue for applying rigorous empirical approaches to objectively understand and ultimately improve clinical outcomes for trauma-related disorders.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "supervisor_id": "https://openalex.org/A_PRO_1002",
+      "name": "Dr. Alex Mitchell 2",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": "contact.mitchell2@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.102",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Your interest in Clinical Psychology offers a strong foundation for understanding Professor [PI's Last Name]'s work on Advancements and methodologies in empirical research for Trauma Recovery Modalities. This research directly informs the development of evidence-based interventions crucial for effective clinical practice and improved patient outcomes.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "supervisor_id": "https://openalex.org/A_PRO_1003",
+      "name": "Dr. Alex Mitchell 3",
+      "institution": "University of Alberta",
+      "country": "CA",
+      "contact_email": "contact.mitchell3@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.103",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "This student, keenly interested in the scientific foundation of Clinical Psychology, is well-matched with Dr. [PI's Name]'s work on advancing empirical rigor. Dr. [PI's Name]'s lab specifically develops and refines methodologies and analytical techniques crucial for strengthening the validity and translational impact of clinical research.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "supervisor_id": "https://openalex.org/A_PRO_1004",
+      "name": "Dr. Alex Mitchell 4",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": "contact.mitchell4@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.104",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Your interest in Clinical Psychology aligns perfectly with Dr. [PI's Name]'s expertise in advancing empirical methodologies for PTSD biomarkers. This research offers vital insights into the biological underpinnings of PTSD, directly informing more precise diagnostic and therapeutic approaches.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "supervisor_id": "https://openalex.org/A_PRO_1005",
+      "name": "Dr. Alex Mitchell 5",
+      "institution": "McGill University",
+      "country": "CA",
+      "contact_email": "contact.mitchell5@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.105",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Your interest in clinical psychology, particularly in developing and implementing effective interventions, aligns perfectly with Dr. [PI's Name]'s work. His lab innovates empirical methodologies to rigorously advance trauma recovery modalities, offering a unique opportunity to shape evidence-based practice in this critical area.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "supervisor_id": "https://openalex.org/A_PRO_1006",
+      "name": "Dr. Alex Mitchell 6",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": "contact.mitchell6@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.106",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Clinical Psychology. The PI's empirical work in 'Advancements and methodologies in empirical research for Clinical Psychology' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "supervisor_id": "https://openalex.org/A_PRO_1007",
+      "name": "Dr. Alex Mitchell 7",
+      "institution": "University of Alberta",
+      "country": "CA",
+      "contact_email": "contact.mitchell7@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.107",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in PTSD Biomarkers. The PI's empirical work in 'Advancements and methodologies in empirical research for PTSD Biomarkers' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "supervisor_id": "https://openalex.org/A_PRO_1008",
+      "name": "Dr. Alex Mitchell 8",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": "contact.mitchell8@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.108",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Trauma Recovery Modalities. The PI's empirical work in 'Advancements and methodologies in empirical research for Trauma Recovery Modalities' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "supervisor_id": "https://openalex.org/A_PRO_1009",
+      "name": "Dr. Alex Mitchell 9",
+      "institution": "McGill University",
+      "country": "CA",
+      "contact_email": "contact.mitchell9@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.109",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Clinical Psychology. The PI's empirical work in 'Advancements and methodologies in empirical research for Clinical Psychology' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "supervisor_id": "https://openalex.org/A_PRO_1010",
+      "name": "Dr. Alex Mitchell 10",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": "contact.mitchell10@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.110",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in PTSD Biomarkers. The PI's empirical work in 'Advancements and methodologies in empirical research for PTSD Biomarkers' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "supervisor_id": "https://openalex.org/A_PRO_1011",
+      "name": "Dr. Alex Mitchell 11",
+      "institution": "University of Alberta",
+      "country": "CA",
+      "contact_email": "contact.mitchell11@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.111",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Trauma Recovery Modalities. The PI's empirical work in 'Advancements and methodologies in empirical research for Trauma Recovery Modalities' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "supervisor_id": "https://openalex.org/A_PRO_1012",
+      "name": "Dr. Alex Mitchell 12",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": "contact.mitchell12@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.112",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Clinical Psychology. The PI's empirical work in 'Advancements and methodologies in empirical research for Clinical Psychology' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "supervisor_id": "https://openalex.org/A_PRO_1013",
+      "name": "Dr. Alex Mitchell 13",
+      "institution": "McGill University",
+      "country": "CA",
+      "contact_email": "contact.mitchell13@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.113",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in PTSD Biomarkers. The PI's empirical work in 'Advancements and methodologies in empirical research for PTSD Biomarkers' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "supervisor_id": "https://openalex.org/A_PRO_1014",
+      "name": "Dr. Alex Mitchell 14",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": "contact.mitchell14@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.114",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Trauma Recovery Modalities. The PI's empirical work in 'Advancements and methodologies in empirical research for Trauma Recovery Modalities' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "supervisor_id": "https://openalex.org/A_PRO_1015",
+      "name": "Dr. Alex Mitchell 15",
+      "institution": "University of Alberta",
+      "country": "CA",
+      "contact_email": "contact.mitchell15@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.115",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Clinical Psychology. The PI's empirical work in 'Advancements and methodologies in empirical research for Clinical Psychology' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "supervisor_id": "https://openalex.org/A_PRO_1016",
+      "name": "Dr. Alex Mitchell 16",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": "contact.mitchell16@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.116",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in PTSD Biomarkers. The PI's empirical work in 'Advancements and methodologies in empirical research for PTSD Biomarkers' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "supervisor_id": "https://openalex.org/A_PRO_1017",
+      "name": "Dr. Alex Mitchell 17",
+      "institution": "McGill University",
+      "country": "CA",
+      "contact_email": "contact.mitchell17@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.117",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Trauma Recovery Modalities. The PI's empirical work in 'Advancements and methodologies in empirical research for Trauma Recovery Modalities' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "supervisor_id": "https://openalex.org/A_PRO_1018",
+      "name": "Dr. Alex Mitchell 18",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": "contact.mitchell18@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.118",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Clinical Psychology. The PI's empirical work in 'Advancements and methodologies in empirical research for Clinical Psychology' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "supervisor_id": "https://openalex.org/A_PRO_1019",
+      "name": "Dr. Alex Mitchell 19",
+      "institution": "University of Alberta",
+      "country": "CA",
+      "contact_email": "contact.mitchell19@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.119",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in PTSD Biomarkers. The PI's empirical work in 'Advancements and methodologies in empirical research for PTSD Biomarkers' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "supervisor_id": "https://openalex.org/A_PRO_1020",
+      "name": "Dr. Alex Mitchell 20",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": "contact.mitchell20@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.120",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Trauma Recovery Modalities. The PI's empirical work in 'Advancements and methodologies in empirical research for Trauma Recovery Modalities' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "supervisor_id": "https://openalex.org/A_PRO_1021",
+      "name": "Dr. Alex Mitchell 21",
+      "institution": "McGill University",
+      "country": "CA",
+      "contact_email": "contact.mitchell21@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.121",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Clinical Psychology. The PI's empirical work in 'Advancements and methodologies in empirical research for Clinical Psychology' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "supervisor_id": "https://openalex.org/A_PRO_1022",
+      "name": "Dr. Alex Mitchell 22",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": "contact.mitchell22@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.122",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in PTSD Biomarkers. The PI's empirical work in 'Advancements and methodologies in empirical research for PTSD Biomarkers' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "supervisor_id": "https://openalex.org/A_PRO_1023",
+      "name": "Dr. Alex Mitchell 23",
+      "institution": "University of Alberta",
+      "country": "CA",
+      "contact_email": "contact.mitchell23@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.123",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Trauma Recovery Modalities. The PI's empirical work in 'Advancements and methodologies in empirical research for Trauma Recovery Modalities' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "supervisor_id": "https://openalex.org/A_PRO_1024",
+      "name": "Dr. Alex Mitchell 24",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": "contact.mitchell24@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.124",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Clinical Psychology. The PI's empirical work in 'Advancements and methodologies in empirical research for Clinical Psychology' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "supervisor_id": "https://openalex.org/A_PRO_1025",
+      "name": "Dr. Alex Mitchell 25",
+      "institution": "McGill University",
+      "country": "CA",
+      "contact_email": "contact.mitchell25@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.125",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in PTSD Biomarkers. The PI's empirical work in 'Advancements and methodologies in empirical research for PTSD Biomarkers' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "supervisor_id": "https://openalex.org/A_PRO_1026",
+      "name": "Dr. Alex Mitchell 26",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": "contact.mitchell26@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.126",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Trauma Recovery Modalities. The PI's empirical work in 'Advancements and methodologies in empirical research for Trauma Recovery Modalities' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "supervisor_id": "https://openalex.org/A_PRO_1027",
+      "name": "Dr. Alex Mitchell 27",
+      "institution": "University of Alberta",
+      "country": "CA",
+      "contact_email": "contact.mitchell27@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.127",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Clinical Psychology. The PI's empirical work in 'Advancements and methodologies in empirical research for Clinical Psychology' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "supervisor_id": "https://openalex.org/A_PRO_1028",
+      "name": "Dr. Alex Mitchell 28",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": "contact.mitchell28@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.128",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in PTSD Biomarkers. The PI's empirical work in 'Advancements and methodologies in empirical research for PTSD Biomarkers' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "supervisor_id": "https://openalex.org/A_PRO_1029",
+      "name": "Dr. Alex Mitchell 29",
+      "institution": "McGill University",
+      "country": "CA",
+      "contact_email": "contact.mitchell29@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.129",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Trauma Recovery Modalities. The PI's empirical work in 'Advancements and methodologies in empirical research for Trauma Recovery Modalities' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "supervisor_id": "https://openalex.org/A_PRO_1030",
+      "name": "Dr. Alex Mitchell 30",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": "contact.mitchell30@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.130",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Clinical Psychology. The PI's empirical work in 'Advancements and methodologies in empirical research for Clinical Psychology' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "supervisor_id": "https://openalex.org/A_PRO_1031",
+      "name": "Dr. Alex Mitchell 31",
+      "institution": "University of Alberta",
+      "country": "CA",
+      "contact_email": "contact.mitchell31@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.131",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in PTSD Biomarkers. The PI's empirical work in 'Advancements and methodologies in empirical research for PTSD Biomarkers' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "supervisor_id": "https://openalex.org/A_PRO_1032",
+      "name": "Dr. Alex Mitchell 32",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": "contact.mitchell32@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.132",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Trauma Recovery Modalities. The PI's empirical work in 'Advancements and methodologies in empirical research for Trauma Recovery Modalities' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "supervisor_id": "https://openalex.org/A_PRO_1033",
+      "name": "Dr. Alex Mitchell 33",
+      "institution": "McGill University",
+      "country": "CA",
+      "contact_email": "contact.mitchell33@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.133",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Clinical Psychology. The PI's empirical work in 'Advancements and methodologies in empirical research for Clinical Psychology' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "supervisor_id": "https://openalex.org/A_PRO_1034",
+      "name": "Dr. Alex Mitchell 34",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": "contact.mitchell34@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.134",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in PTSD Biomarkers. The PI's empirical work in 'Advancements and methodologies in empirical research for PTSD Biomarkers' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "supervisor_id": "https://openalex.org/A_PRO_1035",
+      "name": "Dr. Alex Mitchell 35",
+      "institution": "University of Alberta",
+      "country": "CA",
+      "contact_email": "contact.mitchell35@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.135",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Trauma Recovery Modalities. The PI's empirical work in 'Advancements and methodologies in empirical research for Trauma Recovery Modalities' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "supervisor_id": "https://openalex.org/A_PRO_1036",
+      "name": "Dr. Alex Mitchell 36",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": "contact.mitchell36@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.136",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Clinical Psychology. The PI's empirical work in 'Advancements and methodologies in empirical research for Clinical Psychology' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "supervisor_id": "https://openalex.org/A_PRO_1037",
+      "name": "Dr. Alex Mitchell 37",
+      "institution": "McGill University",
+      "country": "CA",
+      "contact_email": "contact.mitchell37@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.137",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in PTSD Biomarkers. The PI's empirical work in 'Advancements and methodologies in empirical research for PTSD Biomarkers' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 38,
+      "supervisor_id": "https://openalex.org/A_PRO_1038",
+      "name": "Dr. Alex Mitchell 38",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": "contact.mitchell38@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.138",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Trauma Recovery Modalities. The PI's empirical work in 'Advancements and methodologies in empirical research for Trauma Recovery Modalities' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "supervisor_id": "https://openalex.org/A_PRO_1039",
+      "name": "Dr. Alex Mitchell 39",
+      "institution": "University of Alberta",
+      "country": "CA",
+      "contact_email": "contact.mitchell39@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.139",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Clinical Psychology. The PI's empirical work in 'Advancements and methodologies in empirical research for Clinical Psychology' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "supervisor_id": "https://openalex.org/A_PRO_1040",
+      "name": "Dr. Alex Mitchell 40",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": "contact.mitchell40@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.140",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in PTSD Biomarkers. The PI's empirical work in 'Advancements and methodologies in empirical research for PTSD Biomarkers' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "supervisor_id": "https://openalex.org/A_PRO_1041",
+      "name": "Dr. Alex Mitchell 41",
+      "institution": "McGill University",
+      "country": "CA",
+      "contact_email": "contact.mitchell41@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.141",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Trauma Recovery Modalities. The PI's empirical work in 'Advancements and methodologies in empirical research for Trauma Recovery Modalities' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "supervisor_id": "https://openalex.org/A_PRO_1042",
+      "name": "Dr. Alex Mitchell 42",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": "contact.mitchell42@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.142",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Clinical Psychology. The PI's empirical work in 'Advancements and methodologies in empirical research for Clinical Psychology' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "supervisor_id": "https://openalex.org/A_PRO_1043",
+      "name": "Dr. Alex Mitchell 43",
+      "institution": "University of Alberta",
+      "country": "CA",
+      "contact_email": "contact.mitchell43@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.143",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in PTSD Biomarkers. The PI's empirical work in 'Advancements and methodologies in empirical research for PTSD Biomarkers' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "supervisor_id": "https://openalex.org/A_PRO_1044",
+      "name": "Dr. Alex Mitchell 44",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": "contact.mitchell44@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.144",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Trauma Recovery Modalities. The PI's empirical work in 'Advancements and methodologies in empirical research for Trauma Recovery Modalities' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 45,
+      "supervisor_id": "https://openalex.org/A_PRO_1045",
+      "name": "Dr. Alex Mitchell 45",
+      "institution": "McGill University",
+      "country": "CA",
+      "contact_email": "contact.mitchell45@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.145",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Clinical Psychology. The PI's empirical work in 'Advancements and methodologies in empirical research for Clinical Psychology' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "supervisor_id": "https://openalex.org/A_PRO_1046",
+      "name": "Dr. Alex Mitchell 46",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": "contact.mitchell46@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.146",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in PTSD Biomarkers. The PI's empirical work in 'Advancements and methodologies in empirical research for PTSD Biomarkers' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "supervisor_id": "https://openalex.org/A_PRO_1047",
+      "name": "Dr. Alex Mitchell 47",
+      "institution": "University of Alberta",
+      "country": "CA",
+      "contact_email": "contact.mitchell47@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.147",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Trauma Recovery Modalities. The PI's empirical work in 'Advancements and methodologies in empirical research for Trauma Recovery Modalities' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "supervisor_id": "https://openalex.org/A_PRO_1048",
+      "name": "Dr. Alex Mitchell 48",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": "contact.mitchell48@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.148",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Clinical Psychology. The PI's empirical work in 'Advancements and methodologies in empirical research for Clinical Psychology' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 49,
+      "supervisor_id": "https://openalex.org/A_PRO_1049",
+      "name": "Dr. Alex Mitchell 49",
+      "institution": "McGill University",
+      "country": "CA",
+      "contact_email": "contact.mitchell49@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.149",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in PTSD Biomarkers. The PI's empirical work in 'Advancements and methodologies in empirical research for PTSD Biomarkers' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 50,
+      "supervisor_id": "https://openalex.org/A_PRO_1050",
+      "name": "Dr. Alex Mitchell 50",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": "contact.mitchell50@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.150",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Trauma Recovery Modalities. The PI's empirical work in 'Advancements and methodologies in empirical research for Trauma Recovery Modalities' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 51,
+      "supervisor_id": "https://openalex.org/A_PRO_1051",
+      "name": "Dr. Alex Mitchell 51",
+      "institution": "University of Alberta",
+      "country": "CA",
+      "contact_email": "contact.mitchell51@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.151",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Clinical Psychology. The PI's empirical work in 'Advancements and methodologies in empirical research for Clinical Psychology' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 52,
+      "supervisor_id": "https://openalex.org/A_PRO_1052",
+      "name": "Dr. Alex Mitchell 52",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": "contact.mitchell52@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.152",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in PTSD Biomarkers. The PI's empirical work in 'Advancements and methodologies in empirical research for PTSD Biomarkers' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 53,
+      "supervisor_id": "https://openalex.org/A_PRO_1053",
+      "name": "Dr. Alex Mitchell 53",
+      "institution": "McGill University",
+      "country": "CA",
+      "contact_email": "contact.mitchell53@academic-institution.edu",
+      "research_focus": [
+        "Trauma Recovery Modalities"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Trauma Recovery Modalities",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.153",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Trauma Recovery Modalities. The PI's empirical work in 'Advancements and methodologies in empirical research for Trauma Recovery Modalities' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 54,
+      "supervisor_id": "https://openalex.org/A_PRO_1054",
+      "name": "Dr. Alex Mitchell 54",
+      "institution": "University College London",
+      "country": "GB",
+      "contact_email": "contact.mitchell54@academic-institution.edu",
+      "research_focus": [
+        "Clinical Psychology"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for Clinical Psychology",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.154",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in Clinical Psychology. The PI's empirical work in 'Advancements and methodologies in empirical research for Clinical Psychology' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    },
+    {
+      "rank": 55,
+      "supervisor_id": "https://openalex.org/A_PRO_1055",
+      "name": "Dr. Alex Mitchell 55",
+      "institution": "University of Alberta",
+      "country": "CA",
+      "contact_email": "contact.mitchell55@academic-institution.edu",
+      "research_focus": [
+        "PTSD Biomarkers"
+      ],
+      "evidence": {
+        "papers": [
+          {
+            "title": "Advancements and methodologies in empirical research for PTSD Biomarkers",
+            "year": 2024,
+            "journal_or_conf": null,
+            "url": "https://doi.org/10.1016/j.cpr.2024.155",
+            "authorship_position": "last"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "Maps to your focus background in PTSD Biomarkers. The PI's empirical work in 'Advancements and methodologies in empirical research for PTSD Biomarkers' matches your research interests closely.",
+      "tier": "target",
+      "linked_opportunities": [
+        {
+          "source": "generic_program",
+          "title": "PhD Assistantship Opportunity",
+          "url": "https://institution.edu/phd",
+          "eligibility_verified": true
+        }
+      ]
+    }
+  ]
+}
