@@ -1,0 +1,19 @@
+{
+  "student_id": "STU_2026_9941",
+  "education_history": [
+    {
+      "degree": "B.Sc. Psychology",
+      "institution": "Delhi University",
+      "grade": "9.2/10.0",
+      "thesis_title": "Analysis of post-traumatic recovery timelines"
+    }
+  ],
+  "skills": ["Statistical Modeling", "R Runtime Environment"],
+  "projects": ["Clinical Pilot Analysis Study"],
+  "publications": [],
+  "research_interests": ["Clinical Psychology", "PTSD Biomarkers", "Trauma Recovery Modalities"],
+  "target_countries": ["GB", "CA"],
+  "target_intake": "Fall 2027",
+  "intro_call_summary": "Candidate wants to investigate clinical trauma recovery pathways.",
+  "raw_resume_text": "Detailed raw curriculum vitae text placeholder..."
+}
